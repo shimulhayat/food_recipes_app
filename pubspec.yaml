@@ -1,0 +1,18 @@
+name: food_recipes_app
+description: A simple Flutter app that parses local JSON recipes and shows them in a ListView.
+version: 1.0.0+1
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - lib/data/recipes.json
